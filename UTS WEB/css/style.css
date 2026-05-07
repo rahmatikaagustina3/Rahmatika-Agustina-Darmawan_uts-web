@@ -1,0 +1,163 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    background-color: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* LAYOUT */
+.my-container {
+    display: flex;
+}
+
+/* SIDEBAR */
+aside {
+    width: 220px;
+    background-color: white;
+    min-height: 100vh;
+    border-right: 1px solid #ddd;
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li a {
+    display: block;
+    padding: 12px;
+    text-decoration: none;
+    color: #333;
+    border-bottom: 1px solid #eee;
+    transition: 0.3s;
+}
+
+.menu li a:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.menu li a.aktif {
+    background-color: #0d6efd;
+    color: white;
+    font-weight: bold;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* JUDUL */
+.judul {
+    margin-bottom: 10px;
+}
+
+/* CARD SIMPLE */
+.main div {
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* TOMBOL */
+.tombol {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: #0d6efd;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.tombol.edit {
+    background-color: #ffc107;
+    color: black;
+}
+
+.tombol.hapus {
+    background-color: #dc3545;
+}
+
+/* TABEL */
+.table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.table thead {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.table th, 
+.table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .my-container {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+        min-height: auto;
+    }
+}
+
+/* FORM */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input input,
+.input select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Tombol khusus */
+.tombol.simpan {
+    background-color: #198754;
+}
+
+.tombol.reset {
+    background-color: #6c757d;
+}

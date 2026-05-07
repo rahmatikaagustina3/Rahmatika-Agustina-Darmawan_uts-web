@@ -1,0 +1,40 @@
+/* Logo Navbar */
+.logo {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                url('../img/sekolah.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 120px 0;
+    margin-top: 56px;
+}
+
+/* Card Jurusan */
+.jurusan-card {
+    transition: 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.jurusan-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Gambar Card */
+.card img {
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Supaya tidak ketutup navbar */
+section {
+    scroll-margin-top: 70px;
+}
